@@ -148,10 +148,25 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Chess.cpp" />
+    <ClCompile Include="src\Bishop.cpp" />
+    <ClCompile Include="src\Board.cpp" />
+    <ClCompile Include="src\Coordinate.cpp" />
+    <ClCompile Include="src\King.cpp" />
+    <ClCompile Include="src\Knight.cpp" />
+    <ClCompile Include="src\Match.cpp" />
+    <ClCompile Include="src\Movement.cpp" />
+    <ClCompile Include="src\Observer.cpp" />
+    <ClCompile Include="src\Pawn.cpp" />
+    <ClCompile Include="src\Piece.cpp" />
+    <ClCompile Include="src\Player.cpp" />
+    <ClCompile Include="src\Queen.cpp" />
+    <ClCompile Include="src\Rook.cpp" />
+    <ClCompile Include="src\Square.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="include\Bishop.h" />
     <ClInclude Include="include\Board.h" />
+    <ClInclude Include="include\Coordinate.h" />
     <ClInclude Include="include\King.h" />
     <ClInclude Include="include\Knight.h" />
     <ClInclude Include="include\Match.h" />
